@@ -37,20 +37,33 @@ void count_zeros() {
     (void)zeros;
 }
 
+void integer_sqrt() {
+    int n = 50;
+    int root = 0;
+    while ((root + 1) * (root + 1) <= n) root += 1;
+    (void)root;
+}
+
+void midpoint_value() {
+    int a = 14, b = 30;
+    int mid = (a + b) / 2;
+    (void)mid;
+}
+
 extern "C" int hidden_grove();
-extern "C" void lunar_fjord();
-extern "C" void hidden_harbor();
-extern "C" void noble_thicket();
-extern "C" void prime_marble();
+extern "C" void gentle_crescent();
+extern "C" void lunar_prism();
+extern "C" void silver_beacon();
 
 int main() {
     text_contains();
     arithmetic_sum();
     sum_odds();
     count_zeros();
-    lunar_fjord();
-    hidden_harbor();
-    noble_thicket();
-    prime_marble();
+    integer_sqrt();
+    midpoint_value();
+    gentle_crescent();
+    lunar_prism();
+    silver_beacon();
     return hidden_grove();
 }
